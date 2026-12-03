@@ -1,0 +1,40 @@
+#rightH1 {
+    color: aqua;
+    position: absolute;
+    font-size: 200px;
+    left: 50%;
+    bottom: 50%;
+    animation: change-color infinite;
+    animation-duration: 5s;
+}
+
+body {
+    background-color: burlywood;
+}
+
+
+@keyframes change-color {
+
+    0% {
+        color: blue;
+        transform: rotate(0deg) scale(1);
+    }
+
+    5% {
+
+    }
+
+    10% {
+        
+    }
+
+    50% {
+        color: green;
+        transform: rotate(360deg)  scale(0.6);
+    }
+
+    100% {
+        color: blueviolet;
+        transform: rotate(0deg) scale(0.3);
+    }
+}
